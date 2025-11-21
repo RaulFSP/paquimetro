@@ -1,0 +1,113 @@
+:root{
+    --cor-1:#313647;
+    --cor-2:#435663;
+    --cor-3:#A3B087;
+    --cor-4:#FFF8D4;
+    
+}
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: var(--cor-2);
+    color: var(--cor-4);
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    font-size: 1.2rem;
+    
+}
+table, td,th{
+    border: 1px solid var(--cor-3);
+}
+
+header{
+    display: flex;
+    height: 5vh;
+    max-width: 1200px;
+    
+    align-items:center;
+    justify-content: center;
+    background-color: var(--cor-1);
+    color: var(--cor-4);
+    margin: 2rem auto;
+    border-radius: 2rem;
+    border: 2px solid var(--cor-4);
+}
+main{
+    margin: 3rem auto;
+    height: 85vh;
+    width: 992px;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+.sec-info, .sec-entrada{
+    width: 960px;
+    background-color: var(--cor-1);
+    padding: 1rem;
+    border-radius: 1rem;
+    border: 2px solid var(--cor-3);
+}
+
+ul{
+    list-style: square;
+    font-size: 1.2rem;
+    padding: 0 2rem;
+}
+.sec-info > h2, .sec-entrada > h2{
+    font-size: 2rem;
+    color: var(--cor-3);
+    line-height: 3rem;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
+.group-form{
+    border: 1px solid var(--cor-3);
+    font-size: 1.2rem;
+    display: flex;
+}
+
+.group-form > label{
+    width: 30%;
+    text-align: center;
+    background-color: var(--cor-2);
+}
+.group-form > input{
+    width: 70%;
+    text-align: center;
+    border: none;
+    background-color: var(--cor-4);
+
+}
+button[type="submit"]{
+    width: 30%;
+    align-self: center;
+    font-size: 1.5rem;
+    background-color: var(--cor-2);
+    border: 1px solid var(--cor-4);
+    line-height: 2rem;
+    color: var(--cor-4);
+    cursor: pointer;
+}
+button[type="submit"]:hover{
+    transition: 0.5s;
+background-color: var(--cor-4);
+color: var(--cor-1);
+}
+#campoFeedback{
+font-size: 1.5rem;
+text-align: center;
+margin: 1rem 1rem;
+}

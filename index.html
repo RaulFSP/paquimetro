@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Parquimetro</title>
+</head>
+
+<body>
+    <header>
+        <h1>Parquímetro</h1>
+    </header>
+    <main>
+        <section class="sec-info">
+            <h2>Valores</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Valor</th>
+                        <th>Tempo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>R$ 1,00</td>
+                        <td>30 minutos</td>
+                    </tr>
+                    <tr>
+                        <td>R$ 1,75</td>
+                        <td>60 minutos</td>
+                    </tr>
+                    <tr>
+                        <td>R$ 3,00</td>
+                        <td>120 minutos</td>
+                    </tr>
+                </tbody>
+            </table>
+            <h2>Informações</h2>
+            <ul>
+                <li>O tempo máximo de estaciomento é de 2 horas (120 minutos)</li>
+                <li>O valor máximo de entrada aceito é de R$ 3.00</li>
+            </ul>
+        </section>
+        <section class="sec-entrada">
+            <h2>Pagamento</h2>
+
+            <form action="" method="post" id="formPagamento">
+                <div class="group-form">
+                    <label for="valorEntrada">Valor de Entrada</label>
+                    <input id="valorEntrada" type="number" step="0.01" placeholder="3,00" max="3.00" min="1.00"
+                        name="valorEntrada">
+                </div>
+                <button type="submit">Pagar</button>
+            </form>
+            <p id="campoFeedback"></p>
+        </section>
+
+    </main>
+    <script src="index.js"></script>
+</body>
+
+</html>
